@@ -26,7 +26,7 @@ st.markdown("""
         border: 1px solid #3d4461;
     }
     footer {visibility: hidden;}
-    header {visibility: hidden;}
+    [data-testid="stMainMenu"] {visibility: hidden;}
     /* Ajuste para que las tablas se vean mejor en modo oscuro */
     .stDataFrame {border: 1px solid #3d4461; border-radius: 10px;}
     </style>
