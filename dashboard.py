@@ -25,8 +25,13 @@ st.markdown("""
         border-radius: 12px; 
         border: 1px solid #3d4461;
     }
+    /* --- OCULTAR BOTÓN FORK, MENÚ Y PIE DE PÁGINA --- */
+    #MainMenu {visibility: hidden;}
     footer {visibility: hidden;}
+    .stDeployButton {display: none;}
     [data-testid="stMainMenu"] {visibility: hidden;}
+    [data-testid="stToolbar"] {visibility: hidden !important;}
+    [data-testid="stDecoration"] {display: none;}
     /* Ajuste para que las tablas se vean mejor en modo oscuro */
     .stDataFrame {border: 1px solid #3d4461; border-radius: 10px;}
     </style>
